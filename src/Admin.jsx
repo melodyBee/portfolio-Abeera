@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { MODE, loadAdmin, save, signIn, signOut, getSession } from './content.js'
 import ProjectCard from './ProjectCard.jsx'
+import CatLoader from './CatLoader.jsx'
 
 const okUrl = (u) => {
     try {
