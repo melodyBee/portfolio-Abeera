@@ -1,0 +1,14 @@
+.catl{position:relative;width:360px;max-width:100%;height:130px;margin:3rem auto;overflow:hidden}
+.catl::after{content:"";position:absolute;left:0;right:0;bottom:6px;height:3px;background:repeating-linear-gradient(90deg,var(--ink) 0 14px,transparent 14px 28px);opacity:.35;animation:catground .5s linear infinite}
+@keyframes catground{to{background-position:-28px 0}}
+.catl .cat{position:absolute;left:10px;bottom:12px;width:184px;height:106px;background:var(--sheet) 0 0/1288px 106px no-repeat;animation:catrun .6s steps(6) infinite,catshow 3.6s linear infinite}
+.catl .cat.lunge{background-position:-1104px 0;opacity:0;animation:catlunge 3.6s linear infinite}
+@keyframes catrun{to{background-position:-1104px 0}}
+@keyframes catshow{0%,14%{opacity:0}15%,100%{opacity:1}}
+@keyframes catlunge{0%,14%{opacity:1}15%,100%{opacity:0}}
+.catl .cbee{position:absolute;left:0;top:58px;width:29px;height:31px;background:var(--bee) 0 0/58px 31px no-repeat;transform:translate(172px,0);animation:beeflap .16s steps(2) infinite,beeaway 3.6s ease-in-out infinite}
+@keyframes beeflap{to{background-position:-58px 0}}
+@keyframes beeaway{0%{transform:translate(166px,2px);opacity:0}5%{transform:translate(172px,0);opacity:1}14%{transform:translate(180px,-6px)}30%{transform:translate(226px,-26px)}46%{transform:translate(272px,-12px)}64%{transform:translate(318px,-40px)}84%{transform:translate(372px,-30px);opacity:1}94%,100%{transform:translate(404px,-48px);opacity:0}}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.catl-screen{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:var(--bg)}
+.catl-screen .catl{margin:0}
