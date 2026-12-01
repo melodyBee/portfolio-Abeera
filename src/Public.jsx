@@ -213,7 +213,9 @@ export default function Public() {
                         aria-label="A small star. Press it for a secret note."
                         onClick={() => {
                             retrig(star.current, 'tw')
-                            talk('Secret note: the best ideas arrive mid-snack.')
+                            talk(
+                                'Some infinities are bigger than other infinities ~ The fault in our stars'
+                            )
                         }}
                     >
                         ✦
