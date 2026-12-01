@@ -1,4 +1,5 @@
+node_modules
+dist
 .env
-README.md
-node_module
-Admin.jsx
+.env.local
+src/Admin.jsx

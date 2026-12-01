@@ -67,4 +67,4 @@ export default function Public(){
   <p style={{maxWidth:'38rem'}}>{s.contactText}</p>
   <div className="cta">{[['GitHub',s.github,''],['LinkedIn',s.linkedin,'g'],['Medium',s.medium,'y']].filter(x=>x[1]).map(([l,u,c])=><a key={l} className={'btn '+c} href={u} target="_blank" rel="noopener noreferrer">{l} ↗</a>)}</div></section>
  </main>
- <footer>© {new Date().getFullYear()} Abeera Fatima · {s.footer} · <a href="#/admin">Admin</a></footer></>)}
+ <footer>© {new Date().getFullYear()} Abeera Fatima · {s.footer}{import.meta.env.DEV&&<> · <a href="#/admin">Admin</a></>}</footer></>)}
